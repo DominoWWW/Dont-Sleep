@@ -1,7 +1,5 @@
 Name: Dont-Sleep
-version: 1.2.0
-minecraft_version: 26.1-26.3
+version: 1.2.1
+minecraft_version: 26.1-26.4
 notes: |
-  - Added support for Minecraft 26.1+
-  - Added a automatic testing environment for developing
-  - Updated the github workflow to be more generic and easier to use
+  - Added support for Minecraft 26.4
