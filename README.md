@@ -1,9 +1,6 @@
 # Don't Sleep
 
 **Download: [Modrinth](https://modrinth.com/datapack/dont-sleep/versions)**
-
-**For minecraft 26.1 - 26.4!**
-
 Allows players to remind others not to sleep bu using the command `/trigger Dont_Sleep`! 
 
 ## Features
